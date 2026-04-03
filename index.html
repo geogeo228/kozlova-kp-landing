@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>КП и сметы для фестиваля — Море Лап</title>
+  <style>
+    :root{
+      --bg:#f7f7f5;
+      --paper:#ffffff;
+      --text:#121212;
+      --muted:#666;
+      --line:#d9d9d4;
+      --max:1200px;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;
+      color:var(--text);
+      background:var(--bg);
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--max);margin:0 auto;padding:24px}
+    .topbar{
+      position:sticky;top:0;z-index:20;
+      backdrop-filter: blur(10px);
+      background:rgba(247,247,245,.9);
+      border-bottom:1px solid var(--line);
+    }
+    .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+    .brand{font-weight:700;letter-spacing:.02em;white-space:nowrap}
+    .nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+    .nav a{text-decoration:none;font-size:13px;color:var(--muted);border:1px solid var(--line);padding:8px 10px;border-radius:999px;background:var(--paper)}
+    header.hero{padding:52px 0 24px}
+    .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted);margin:0 0 10px}
+    h1{margin:0;font-size:clamp(36px,6vw,72px);line-height:1.02;letter-spacing:-.04em}
+    .lead{max-width:920px;margin:18px 0 0;color:#2a2a2a;font-size:18px}
+    section{padding:18px 0 22px}
+    .section-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+    h2{margin:0 0 14px;font-size:30px;line-height:1.1;letter-spacing:-.03em}
+    h3{margin:28px 0 14px;font-size:24px;line-height:1.15;letter-spacing:-.02em}
+    table{width:100%;border-collapse:collapse;background:var(--paper)}
+    th,td{border:1px solid var(--line);padding:12px;text-align:left;vertical-align:top;font-size:14px}
+    th{font-weight:700;background:#f0f0ec}
+    .copyable{cursor:copy}
+    .copyable:hover{background:#fafaf8}
+    .small{font-size:12px;color:var(--muted);margin:10px 0 0}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    .meta{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+    .meta .item{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px}
+    .meta .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+    .meta .v{font-size:18px;font-weight:600;line-height:1.2}
+    .section-meta{
+      margin-top:14px;
+      padding-top:12px;
+      border-top:1px solid var(--line);
+      font-size:13px;
+      color:var(--muted);
+    }
+    .divider{
+      height:1px;
+      background:var(--line);
+      margin:28px 0;
+    }
+    .clean-list{
+      margin:0;
+      padding-left:18px;
+    }
+    .clean-list li{
+      margin:0 0 6px;
+    }
+    .clean-list li:last-child{
+      margin-bottom:0;
+    }
+    footer{padding:20px 0 48px;color:var(--muted);font-size:13px}
+    @media (max-width:900px){
+      .meta{grid-template-columns:1fr 1fr}
+      .topbar .wrap{align-items:flex-start;flex-direction:column}
+      .nav{justify-content:flex-start}
+    }
+    @media (max-width:640px){
+      .wrap{padding:16px}
+      .section-card{padding:16px}
+      .meta{grid-template-columns:1fr}
+      th,td{font-size:13px;padding:10px}
+      .nav a{font-size:12px;padding:7px 9px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="brand">МОРЕ ЛАП — КП И СМЕТЫ ДЛЯ ФЕСТИВАЛЯ</div>
+      <nav class="nav">
+        <a href="#gantt">Гант</a>
+        <a href="#strategy">Результаты стратегии</a>
+        <a href="#digital">Диджитал-система</a>
+        <a href="#print">Офлайн-носители</a>
+        <a href="#env">Среда</a>
+        <a href="#auto">Автоматизации</a>
+        <a href="#cost">Стоимость разработки</a>
+        <a href="#logic">Логика КП</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Стратегия · дизайн · автоматизация</p>
+      <h1>КП и сметы для фестиваля «Море Лап»</h1>
+      <p class="lead">Структурная HTML-версия: логика разработки, результаты стратегии, дизайн, автоматизации и общая стоимость разработки для запуска фестиваля к середине июня.</p>
+
+      <div class="meta">
+        <div class="item"><div class="k">Фестиваль</div><div class="v">13–14 июня 2026</div></div>
+        <div class="item"><div class="k">Формат</div><div class="v">B2C pet-friendly фестиваль</div></div>
+        <div class="item"><div class="k">Город</div><div class="v">Сочи</div></div>
+        <div class="item"><div class="k">Цель</div><div class="v">Запуск и усиление проекта</div></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap grid">
+
+    <section id="gantt" class="section-card">
+      <h2>1. Диаграмма Ганта на 2,5 месяца</h2>
+      <table>
+        <thead><tr><th>Задача</th><th>06–12 апр</th><th>13–19 апр</th><th>20–26 апр</th><th>27 апр–03 мая</th><th>04–10 мая</th><th>11–17 мая</th><th>18–24 мая</th><th>25–31 мая</th><th>01–07 июн</th><th>08–14 июн</th></tr></thead>
+        <tbody>
+          <tr><td>Стратегия</td><td>■</td><td>■</td><td>■</td><td>■</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>Дизайн</td><td>■</td><td>■ визуальный язык айдентики</td><td>■ прототип сайта</td><td>■ Figma лендинг</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td><td>■</td></tr>
+          <tr><td>Автоматизация</td><td></td><td></td><td></td><td></td><td>■</td><td>■</td><td>■</td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="strategy" class="section-card">
+      <h2>2. Результаты стратегии</h2>
+      <table>
+        <thead><tr><th>№</th><th>Результат</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="copyable">Концепция</td></tr>
+          <tr><td>2</td><td class="copyable">Позиционирование</td></tr>
+          <tr><td>3</td><td class="copyable">ЦА</td></tr>
+          <tr><td>4</td><td class="copyable">Программа</td></tr>
+          <tr><td>5</td><td class="copyable">Механики продвижения</td></tr>
+          <tr><td>6</td><td class="copyable">Аналитика и KPI</td></tr>
+          <tr><td>7</td><td class="copyable">Пост-продакшн</td></tr>
+          <tr><td>8</td><td class="copyable">Адаптация коммуникационной стратегии</td></tr>
+          <tr><td>9</td><td class="copyable">Механики автоматизации</td></tr>
+        </tbody>
+      </table>
+      <div class="section-meta">Стоимость разработки: 90 000 ₽ · Срок: 14 дней</div>
+    </section>
+
+    <section class="section-card">
+      <div id="digital">
+        <h2>3. Диджитал-система</h2>
+        <table>
+          <thead><tr><th>№</th><th>Продукт</th><th>Количество</th><th>Комментарий</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="copyable">Обновление айдентики: цветовая система, типографика, стилистические образы</td><td>1</td><td class="copyable">Основа первого уровня.</td></tr>
+            <tr><td>2</td><td class="copyable">Прототип лендинга в Figma + Figma-макеты сайта + опционально вёрстка на Tilda или написание HTML</td><td>1</td><td class="copyable">Со сформированными текстами и логикой подачи на основе результатов стратегии. Ориентировочно +30 000 ₽ к стоимости.</td></tr>
+            <tr><td>3</td><td class="copyable">Разработка шаблонов постов по контент-матрице</td><td>1 пакет</td><td class="copyable">Контент-матрица формируется на основе стратегии.</td></tr>
+            <tr><td>4</td><td class="copyable">Промптбук + система генерации + обучение контент-менеджера</td><td>1</td><td class="copyable">Даёт возможность самостоятельно генерировать изображения.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="divider"></div>
+
+      <div id="print">
+        <h3>4. Офлайн-носители</h3>
+        <table>
+          <thead><tr><th>№</th><th>Продукт</th><th>Количество</th><th>Комментарий</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td class="copyable">Афиша</td><td>1 пакет</td><td class="copyable">Количество макетов уточняется после этапа исследования и на основе понимания возможностей подрядчиков.</td></tr>
+            <tr><td>2</td><td class="copyable">Лифлет</td><td>1 пакет</td><td class="copyable">Количество макетов уточняется после этапа исследования и на основе понимания возможностей подрядчиков.</td></tr>
+            <tr><td>3</td><td class="copyable">Карта фестиваля</td><td>1</td><td class="copyable">Уточняется после финализации программы и зонирования.</td></tr>
+            <tr><td>4</td><td class="copyable">Бейджи</td><td>1 пакет</td><td class="copyable">Уточняется после определения ролей и типов участников.</td></tr>
+            <tr><td>5</td><td class="copyable">Концепция мерча</td><td>1</td><td class="copyable">Футболки, худи, шопперы, поводки / шлейки / ошейники, банданы, миски, значки, носки, бутылки, кепки.</td></tr>
+            <tr><td>6</td><td class="copyable">Мерч-позиции</td><td>1 пакет</td><td class="copyable">Количество и состав уточняются после этапа исследования и на основе понимания возможностей подрядчиков.</td></tr>
+          </tbody>
+        </table>
+        <div class="section-meta">Стоимость разработки: входит в блок дизайна 230 000 ₽ · Срок: апрель — июнь 2026</div>
+      </div>
+    </section>
+
+    <section id="env" class="section-card">
+      <h2>5. Среда и навигация</h2>
+      <p class="small">Состав проекта необходимо уточнить на этапе дизайн-исследования. Это дополнительный блок работ.</p>
+      <table>
+        <thead><tr><th>№</th><th>Продукт</th><th>Количество</th><th>Комментарий</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td class="copyable">Навигационная система</td><td>1</td><td class="copyable">Дополнительный блок.</td></tr>
+          <tr><td>2</td><td class="copyable">Входы / карта</td><td>1 система</td><td class="copyable">Зависит от финальной геометрии площадки.</td></tr>
+          <tr><td>3</td><td class="copyable">Сцена + лекторий + зона отдыха + мастер-классы + аджилити + фуд-корт + дополнительные зоны</td><td>1 пакет</td><td class="copyable">Уточняется после финальной программы.</td></tr>
+          <tr><td>4</td><td class="copyable">Баннеры + бренд-волл</td><td>1 пакет</td><td class="copyable">Зависит от количества конструкций и площадок.</td></tr>
+          <tr><td>5</td><td class="copyable">Навигационные стеллы + навигация</td><td>1 пакет</td><td></td></tr>
+          <tr><td>6</td><td class="copyable">Коммуникация и оформление в партнёрских зонах</td><td>1 пакет</td><td class="copyable">Отдельный контур оформления.</td></tr>
+        </tbody>
+      </table>
+      <div class="section-meta">Стоимость разработки: +90 000 ₽ к блоку дизайна · Срок: май — июнь 2026</div>
+    </section>
+
+    <section id="auto" class="section-card">
+      <h2>6. Автоматизации</h2>
+      <table>
+        <thead><tr><th>№</th><th>Решение</th><th>Стоимость</th><th>Содержание</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td class="copyable">Регистрация + QR + контроль входа</td>
+            <td class="copyable">70 000 ₽</td>
+            <td class="copyable">Что решает: Фестиваль впервые получает точную статистику доходимости — не «зарегистрировалось», а «реально пришло».<br>Что получает организатор: живой счётчик зарегистрировано/пришло, журнал входов, экспорт базы.</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td class="copyable">ИИ-ассистент для гостей и на сайт</td>
+            <td class="copyable">90 000 ₽ + стоимость токенов</td>
+            <td class="copyable">Что решает: быстрая информация для гостя, инновационная и технологическое позиционирование.</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td class="copyable">Контроль посещаемости стендов</td>
+            <td class="copyable">55 000 ₽</td>
+            <td class="copyable">Включает Игровую механику, которая повышает посещаемость и лояльность гостей. Даёт: Даёт спонсорам измеримую статистику посещаемости.</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td class="copyable">Опционально: Система коммуникации команды с базой знаний</td>
+            <td class="copyable">по запросу</td>
+            <td class="copyable">Для волонтёров, подрядчиков, менеджеров и внутренней координации.</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td class="copyable">Опционально: Рассылки и уведомления</td>
+            <td class="copyable">60 000 ₽</td>
+            <td class="copyable">Маркетинговая история.</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td class="copyable">Опционально: АИ-агент для генерации контента</td>
+            <td class="copyable">по запросу</td>
+            <td class="copyable">Генерация контента под задачи фестиваля.</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="section-meta">Базовая конфигурация: от 70 000 ₽ · Срок: 04 мая — 24 мая 2026</div>
+    </section>
+
+    <section id="cost" class="section-card">
+      <h2>7. Стоимость разработки</h2>
+      <table>
+        <thead><tr><th>Направление</th><th>Блок</th><th>Стоимость</th><th>Комментарий</th></tr></thead>
+        <tbody>
+          <tr><td>Стратегия</td><td class="copyable">Результаты стратегии</td><td>90 000 ₽</td><td class="copyable">Срок: 14 дней</td></tr>
+          <tr><td>Дизайн</td><td class="copyable">Диджитал-система + Офлайн-носители</td><td>230 000 ₽</td><td class="copyable">Базовый набор офлайн- и онлайн-носителей</td></tr>
+          <tr><td>Среда и навигация</td><td class="copyable">Дополнительный блок</td><td>+90 000 ₽</td><td class="copyable">Дополнительный блок работ</td></tr>
+          <tr><td>Автоматизация</td><td class="copyable">Регистрация + QR + контроль входа</td><td>70 000 ₽</td><td class="copyable">Базовый модуль</td></tr>
+          <tr><td>Автоматизация</td><td class="copyable">ИИ-ассистент для гостей и на сайт</td><td>90 000 ₽ + стоимость токенов</td><td class="copyable">Дополнительный модуль</td></tr>
+          <tr><td>Автоматизация</td><td class="copyable">Игровая механика</td><td>55 000 ₽</td><td class="copyable">Дополнительный модуль</td></tr>
+          <tr><td>Автоматизация</td><td class="copyable">Система коммуникации команды с базой знаний</td><td>по запросу</td><td class="copyable">Опционально</td></tr>
+          <tr><td>Автоматизация</td><td class="copyable">Рассылки и уведомления</td><td>60 000 ₽</td><td class="copyable">Опционально</td></tr>
+          <tr><td>Автоматизация</td><td class="copyable">АИ-агент для генерации контента</td><td>по запросу</td><td class="copyable">Опционально</td></tr>
+          <tr><td>Итого базовая разработка</td><td class="copyable">Стратегия + Дизайн + Регистрация / QR / контроль входа</td><td>390 000 ₽</td><td class="copyable">К середине июня</td></tr>
+          <tr><td>Итого с ИИ-ассистентом</td><td class="copyable">Стратегия + Дизайн + Регистрация / QR / контроль входа + ИИ-ассистент</td><td>480 000 ₽ + стоимость токенов</td><td class="copyable">К середине июня</td></tr>
+          <tr><td>Итого с ИИ-ассистентом и игровой механикой</td><td class="copyable">Стратегия + Дизайн + Регистрация / QR / контроль входа + ИИ-ассистент + Игровая механика</td><td>535 000 ₽ + стоимость токенов</td><td class="copyable">К середине июня</td></tr>
+          <tr><td>Итого с блоком среды</td><td class="copyable">Стратегия + Дизайн + Среда + Регистрация / QR / контроль входа + ИИ-ассистент + Игровая механика</td><td>625 000 ₽ + стоимость токенов</td><td class="copyable">К середине июня</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="logic" class="section-card">
+      <h2>8. Логика КП</h2>
+      <table>
+        <thead><tr><th>№</th><th>Название блока</th><th>Содержимое блока</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td class="copyable">Проблема организаторов</td>
+            <td class="copyable"><ul class="clean-list"><li>Нет чёткой статистики.</li><li>Количество регистраций — не чистая цифра.</li><li>Нет AI-ассистента.</li><li>Нету какого-то одного позиционирования.</li><li>Проект не сформирован на уровне бизнеса, задач и позиционирования.</li><li>Нет стратегии решения задач головного бизнеса.</li><li>Не продающий лендинг.</li><li>Отсутствие раскрытия ценности.</li><li>Отсутствие простроенной CGM.</li><li>Нужен упакованный продукт.</li><li>Каждый раз, когда нужно сделать новую презентацию, не думать о том, как её оформлять.</li><li>Проблемы с дизайном в прошлом: нестабильная работа с фрилансерами.</li></ul></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td class="copyable">Почему не просто редизайн</td>
+            <td class="copyable"><ul class="clean-list"><li>Перед вопросом дизайна нужно уточнить, что именно представляет собой фестиваль, какую задачу он решает и что именно должен делать дизайн.</li><li>Нужно уточнить бизнес-задачу для дизайна.</li><li>Нам нужно наполнение, а от него зависит вся структура страницы, сайта и носителей.</li><li>Дизайн для дизайна не сработает.</li><li>Связка стратегия + дизайн + автоматизация работает на конкретные бизнес-метрики и на решение задачи.</li></ul></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td class="copyable">Стратегия</td>
+            <td class="copyable"><ul class="clean-list"><li>Когда скорость — ключевой фактор успеха.</li><li>Интервью с ключевыми лицами вашей компании.</li><li>Экспресс-анализ бренда, конкурентов и аудитории.</li><li>Формирование гипотезы позиционирования.</li><li>Подготовка конкретных рекомендаций.</li><li>Презентация результатов.</li><li>CGM / Customer Journey Map.</li><li>Внедрение результатов вплоть до начала фестиваля.</li><li>Анализ и аналитика результатов после.</li></ul></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td class="copyable">Что даёт стратегия</td>
+            <td class="copyable"><ul class="clean-list"><li>Уточняет бизнес-задачу для дизайна.</li><li>Уточняет, что именно представляет собой фестиваль.</li><li>Уточняет, какую задачу он решает.</li><li>Формирует понимание всей информации и того, как мы это преподносим.</li><li>Даёт основу для сайта, коммуникаций и носителей.</li><li>Даёт основу для реализации задач партнёров и подтверждения результатов.</li></ul></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td class="copyable">Дизайн первого уровня</td>
+            <td class="copyable">Базовый набор офлайн- и онлайн-носителей для запуска фестиваля, привлечения аудитории и удержания внимания аудитории.</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td class="copyable">Результат дизайн-пакета</td>
+            <td class="copyable"><ul class="clean-list"><li>Figma-макеты сайта.</li><li>Дизайн-система.</li><li>Разработка и запуск носителей в производство.</li></ul></td>
+          </tr>
+          <tr>
+            <td>6.2</td>
+            <td class="copyable">Разработка сайта</td>
+            <td class="copyable"><ul class="clean-list"><li>Опционально: вёрстка на Tilda или написание HTML.</li><li>Есть вариант сделать сайт в коде и разместить на собственном HTML, что значительно ускорит и удешевит процесс разработки и пойдёт под задачу.</li></ul></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td class="copyable">AI-автоматизация первого уровня</td>
+            <td class="copyable"><ul class="clean-list"><li>Пакет 1. AI-менеджер — от 90 000 ₽.</li><li>Подходит для запуска фестиваля 2026.</li><li>Цель: автоматизировать коммуникации с гостями.</li><li>AI-ассистент на сайте + бот в мессенджере, ответы по программе, регистрации, навигации, базовая аналитика вопросов.</li></ul></td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td class="copyable">Результат AI-автоматизации</td>
+            <td class="copyable"><ul class="clean-list"><li>Единая цифровая система поддержки для гостей и команды.</li><li>Снижение ручной коммуникации.</li><li>Быстрая и понятная коммуникация до и во время фестиваля.</li><li>База знаний, которая остаётся у проекта и работает в следующих сезонах.</li><li>Более управляемая работа с регистрацией, обращениями и внутренними процессами.</li></ul></td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td class="copyable">Связка с задачами головного бизнеса</td>
+            <td class="copyable"><ul class="clean-list"><li>B2C фестиваль бесплатный для посетителей, финансируется партнёрами.</li><li>Работа 3 года в минус, задача — выйти в ноль.</li><li>Чем больше людей на площадке, тем легче приглашать партнёров.</li><li>Стратегия + брендинг + автоматизация = один контур под аудиторию, партнёров и запуск.</li></ul></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td class="copyable">Параллельная логика работ</td>
+            <td class="copyable"><ul class="clean-list"><li>Стратегия, дизайн и автоматизация могут идти параллельно.</li><li>Первый этап — под июнь.</li><li>Следующий этап — после анализа метрик и результата запуска.</li></ul></td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td class="copyable">Что дальше после июня</td>
+            <td class="copyable"><ul class="clean-list"><li>Если фестиваль себя сейчас в этом году зарекомендует определённым образом, тогда можно говорить о дальнейшей разработке стратегии.</li><li>Дальше — полноценная бренд-платформа, партнёрские презентации, контур взаимодействия в команде.</li></ul></td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td class="copyable">Цель первого КП</td>
+            <td class="copyable"><ul class="clean-list"><li>Согласоваться на сотрудничество.</li><li>Идти на этап определения бюджета, оплаты и сроков.</li><li>Начать работу в ближайшее время.</li></ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <footer class="wrap">Дата формирования: 3 апреля 2026</footer>
+
+  <script>
+    document.querySelectorAll('.copyable').forEach(el => {
+      el.addEventListener('click', async () => {
+        const text = el.innerText.trim();
+        try {
+          await navigator.clipboard.writeText(text);
+          const old = el.style.backgroundColor;
+          el.style.backgroundColor = '#ecece7';
+          setTimeout(() => { el.style.backgroundColor = old; }, 250);
+        } catch(e) {}
+      });
+    });
+  </script>
+</body>
+</html>
